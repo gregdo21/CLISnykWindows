@@ -1,3 +1,4 @@
+#!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Run this script as Administrator as it affects the system PATH to add Snyk CLI !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 # Create the destination folder
 $destDir = "C:\Tools\Snyk"
 if (-not (Test-Path $destDir)) {
